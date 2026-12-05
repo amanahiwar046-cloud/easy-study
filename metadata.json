@@ -1,0 +1,6 @@
+{
+  "name": "Easy Study",
+  "description": "Search CBSE and MP Board previous year question papers by board, medium, class, subject, and year.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

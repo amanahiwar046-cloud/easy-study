@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Easy Study</string>
+    <string name="hero_subtitle">CBSE aur MP Board ke purane prashn patra khojein</string>
+    <string name="logo_content_description">Easy Study school logo</string>
+    <string name="section_question_paper_search">Question Paper Search</string>
+    <string name="label_board">Board / बोर्ड</string>
+    <string name="label_medium">Medium / माध्यम</string>
+    <string name="label_class">Class / कक्षा</string>
+    <string name="label_subject">Subject / विषय</string>
+    <string name="placeholder_subject">Jaise: Hindi, English, Maths</string>
+    <string name="label_quick_subjects">Quick picks</string>
+    <string name="label_year">Year / साल</string>
+    <string name="button_search_paper">Paper Dhundho / प्रश्न पत्र खोजें</string>
+    <string name="error_subject_required">Kripya subject likhein / Please enter a subject.</string>
+    <string name="search_note">Search karne par web results khulenge. Papers app mein pehle se save nahi hain. Kuch papers ke liye internet zaroori hoga.</string>
+    <string name="section_app_features">App Features</string>
+    <string name="feature_boards">CBSE aur MP Board</string>
+    <string name="feature_mediums">Hindi aur English Medium</string>
+    <string name="feature_classes">Class 1 se 12 tak</string>
+    <string name="feature_year_search">Subject aur year-wise search</string>
+    <string name="section_recent_search">Recent Search</string>
+    <string name="recent_search_empty">Abhi koi search nahi hui.</string>
+    <string name="recent_search_clear">Clear</string>
+    <string name="recent_search_fill_cd">Load query into search form</string>
+    <string name="footer_tagline">Easy Study • Study Smart, Score High</string>
+    <string name="results_title">Search Results</string>
+    <string name="results_back_cd">Navigate back</string>
+    <string name="results_refresh_cd">Refresh results</string>
+    <string name="results_open_browser_cd">Open in browser</string>
+    <string name="results_share_cd">Share search link</string>
+    <string name="results_open_external_label">Open in Browser</string>
+    <string name="results_pdf_opening">Opening PDF / download in browser…</string>
+    <string name="results_no_browser">No browser app found to open this link.</string>
+    <string name="clear_subject_cd">Clear subject</string>
+</resources>
